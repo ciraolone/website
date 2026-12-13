@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T07:00:09Z",
+  "updated_at": "2026-12-13T07:00:03Z",
   "counts": {
     "videos": 1018,
     "playlists": 151,
@@ -168,20 +168,20 @@
       "url": "https://youtu.be/0uNXaHKCitc"
     },
     {
-      "video_id": "YCHHOQU3A5Q",
-      "type": "video",
-      "title": "Ti presentiamo BRILLA SU YOUTUBE, 3a edizione! ✨ E rispondiamo alle tue domande!",
-      "date": "2026-09-14",
-      "duration": 5266,
-      "url": "https://youtu.be/YCHHOQU3A5Q"
-    },
-    {
       "video_id": "RWKD8U0HzpQ",
       "type": "video",
       "title": "L'AGENTE AI che LAVORA al POSTO TUO ✨ Strategia, organizzazione, sito, contenuti... tutto!",
       "date": "2026-09-14",
       "duration": 2693,
       "url": "https://youtu.be/RWKD8U0HzpQ"
+    },
+    {
+      "video_id": "YCHHOQU3A5Q",
+      "type": "video",
+      "title": "Ti presentiamo BRILLA SU YOUTUBE, 3a edizione! ✨ E rispondiamo alle tue domande!",
+      "date": "2026-09-14",
+      "duration": 5266,
+      "url": "https://youtu.be/YCHHOQU3A5Q"
     },
     {
       "video_id": "agAkBFZcu68",
@@ -232,20 +232,20 @@
       "url": "https://youtu.be/SjUfAyFhZag"
     },
     {
-      "video_id": "hhf-HWl0FWY",
-      "type": "video",
-      "title": "CAPCUT in 15 MINUTI ⏱️ MONTARE VIDEO GRATIS con l'AI",
-      "date": "2026-07-22",
-      "duration": 1049,
-      "url": "https://youtu.be/hhf-HWl0FWY"
-    },
-    {
       "video_id": "iNeZXW29nYo",
       "type": "video",
       "title": "CAPCUT dalla A alla Z 🎬 CORSO COMPLETO sul VIDEO EDITOR GRATIS dove l'AI MONTA AL POSTO TUO",
       "date": "2026-07-22",
       "duration": 8835,
       "url": "https://youtu.be/iNeZXW29nYo"
+    },
+    {
+      "video_id": "hhf-HWl0FWY",
+      "type": "video",
+      "title": "CAPCUT in 15 MINUTI ⏱️ MONTARE VIDEO GRATIS con l'AI",
+      "date": "2026-07-22",
+      "duration": 1049,
+      "url": "https://youtu.be/hhf-HWl0FWY"
     },
     {
       "video_id": "-RzPQSS3Bhw",
@@ -520,12 +520,12 @@
       "url": "https://youtu.be/WkcyAfNlgtg"
     },
     {
-      "video_id": "O6LufsxEbcU",
+      "video_id": "gkcW0RVr8k4",
       "type": "video",
-      "title": "ADOBE ILLUSTRATOR - CORSO COMPLETO per creare GRAFICHE VETTORIALI DA ZERO (disegnamo un logo)",
+      "title": "PHOTOSHOP - CORSO COMPLETO per la GRAFICA e il FOTORITOCCO (dalle basi al progetto finale!)",
       "date": "2026-02-03",
-      "duration": 9824,
-      "url": "https://youtu.be/O6LufsxEbcU"
+      "duration": 7816,
+      "url": "https://youtu.be/gkcW0RVr8k4"
     },
     {
       "video_id": "9WCluVZLR-I",
@@ -536,12 +536,12 @@
       "url": "https://youtu.be/9WCluVZLR-I"
     },
     {
-      "video_id": "gkcW0RVr8k4",
+      "video_id": "O6LufsxEbcU",
       "type": "video",
-      "title": "PHOTOSHOP - CORSO COMPLETO per la GRAFICA e il FOTORITOCCO (dalle basi al progetto finale!)",
+      "title": "ADOBE ILLUSTRATOR - CORSO COMPLETO per creare GRAFICHE VETTORIALI DA ZERO (disegnamo un logo)",
       "date": "2026-02-03",
-      "duration": 7816,
-      "url": "https://youtu.be/gkcW0RVr8k4"
+      "duration": 9824,
+      "url": "https://youtu.be/O6LufsxEbcU"
     },
     {
       "video_id": "qKgXJ30c6OI",
@@ -592,12 +592,12 @@
       "url": "https://youtu.be/juAFak3JQ40"
     },
     {
-      "video_id": "8K28c2cog48",
+      "video_id": "Q623fJEPvYo",
       "type": "video",
-      "title": "NOTEBOOK LM 🧠 Corso Completo all'IA di Google che ESTENDE il tuo Cervello",
+      "title": "Usa OUTLOOK come un NINJA 🥷 CORSO COMPLETO per usarlo da VERI PROFESSIONISTI",
       "date": "2025-12-21",
-      "duration": 3941,
-      "url": "https://youtu.be/8K28c2cog48"
+      "duration": 2808,
+      "url": "https://youtu.be/Q623fJEPvYo"
     },
     {
       "video_id": "m_By_Z4tX_M",
@@ -616,12 +616,12 @@
       "url": "https://youtu.be/Rwy44gWV5fU"
     },
     {
-      "video_id": "Q623fJEPvYo",
+      "video_id": "8K28c2cog48",
       "type": "video",
-      "title": "Usa OUTLOOK come un NINJA 🥷 CORSO COMPLETO per usarlo da VERI PROFESSIONISTI",
+      "title": "NOTEBOOK LM 🧠 Corso Completo all'IA di Google che ESTENDE il tuo Cervello",
       "date": "2025-12-21",
-      "duration": 2808,
-      "url": "https://youtu.be/Q623fJEPvYo"
+      "duration": 3941,
+      "url": "https://youtu.be/8K28c2cog48"
     },
     {
       "video_id": "uLPRSzsr62U",
@@ -1864,20 +1864,20 @@
       "url": "https://youtu.be/S4Yjai3f0tU"
     },
     {
-      "video_id": "PLDhDfv9Kmg1SlKxebE6ailXQlxnUH67mW",
-      "type": "playlist",
-      "title": "ECCO COME HO CREATO UN'APP CON L'AI 😱",
-      "date": "2024-10-11",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SlKxebE6ailXQlxnUH67mW"
-    },
-    {
       "video_id": "PLDhDfv9Kmg1RFHRhSckkMt1VYXpenyFJk",
       "type": "playlist",
       "title": "Tutti i video con Cloudways",
       "date": "2024-10-11",
       "duration": null,
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RFHRhSckkMt1VYXpenyFJk"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1SlKxebE6ailXQlxnUH67mW",
+      "type": "playlist",
+      "title": "ECCO COME HO CREATO UN'APP CON L'AI 😱",
+      "date": "2024-10-11",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SlKxebE6ailXQlxnUH67mW"
     },
     {
       "video_id": "QA25uGZDZ7U",
@@ -2352,20 +2352,20 @@
       "url": "https://youtu.be/8Rp39Rk1BmY"
     },
     {
-      "video_id": "PLDhDfv9Kmg1Rwcoa7BRONZWSsd3ZP6Yff",
-      "type": "playlist",
-      "title": "Tutti i VIDEO EDITOR 🎬 Corsi completi GRATIS",
-      "date": "2024-02-27",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Rwcoa7BRONZWSsd3ZP6Yff"
-    },
-    {
       "video_id": "PLDhDfv9Kmg1RjlYsHrc5f8TXZPY0itQyx",
       "type": "playlist",
       "title": "Marketing e Sito Web",
       "date": "2024-02-27",
       "duration": null,
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RjlYsHrc5f8TXZPY0itQyx"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1Rwcoa7BRONZWSsd3ZP6Yff",
+      "type": "playlist",
+      "title": "Tutti i VIDEO EDITOR 🎬 Corsi completi GRATIS",
+      "date": "2024-02-27",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Rwcoa7BRONZWSsd3ZP6Yff"
     },
     {
       "video_id": "90qwgGfCVGA",
@@ -3296,20 +3296,20 @@
       "url": "https://youtu.be/zjWv3KJflcw"
     },
     {
-      "video_id": "PLDhDfv9Kmg1RPF-LGNoXLg6Is7FIqPfoP",
-      "type": "playlist",
-      "title": "Tutti i Channel Check in versione Compatta",
-      "date": "2023-03-28",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RPF-LGNoXLg6Is7FIqPfoP"
-    },
-    {
       "video_id": "PLDhDfv9Kmg1TuINqWqRr9ortuEW2VKOA3",
       "type": "playlist",
       "title": "Tutti i CHANNEL CHECK completi! 🔍",
       "date": "2023-03-28",
       "duration": null,
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TuINqWqRr9ortuEW2VKOA3"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1RPF-LGNoXLg6Is7FIqPfoP",
+      "type": "playlist",
+      "title": "Tutti i Channel Check in versione Compatta",
+      "date": "2023-03-28",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RPF-LGNoXLg6Is7FIqPfoP"
     },
     {
       "video_id": "aYPpn_WxcoI",
@@ -3584,30 +3584,6 @@
       "url": "https://youtu.be/Y3FmuE3j_qU"
     },
     {
-      "video_id": "9o6SX92zb08",
-      "type": "video",
-      "title": "AFFINITY DESIGNER per DESIGN e GRAFICA VETTORIALE | Corso COMPLETO e GRATIS",
-      "date": "2023-02-15",
-      "duration": 12755,
-      "url": "https://youtu.be/9o6SX92zb08"
-    },
-    {
-      "video_id": "cVxAPBLXAeU",
-      "type": "video",
-      "title": "AFFINITY DESIGNER: tutorial per principianti in italiano",
-      "date": "2023-02-15",
-      "duration": 1356,
-      "url": "https://youtu.be/cVxAPBLXAeU"
-    },
-    {
-      "video_id": "pj8kHuzXIBg",
-      "type": "video",
-      "title": "CAPTURE ONE per il FOTORITOCCO | Corso COMPLETO e GRATIS",
-      "date": "2023-02-15",
-      "duration": 11783,
-      "url": "https://youtu.be/pj8kHuzXIBg"
-    },
-    {
       "video_id": "MhPKbc3SKbQ",
       "type": "video",
       "title": "Crea SUBITO il tuo PODCAST | Corso COMPLETO sul PODCASTING",
@@ -3622,6 +3598,30 @@
       "date": "2023-02-15",
       "duration": 8029,
       "url": "https://youtu.be/F-dqHwn2R9o"
+    },
+    {
+      "video_id": "pj8kHuzXIBg",
+      "type": "video",
+      "title": "CAPTURE ONE per il FOTORITOCCO | Corso COMPLETO e GRATIS",
+      "date": "2023-02-15",
+      "duration": 11783,
+      "url": "https://youtu.be/pj8kHuzXIBg"
+    },
+    {
+      "video_id": "cVxAPBLXAeU",
+      "type": "video",
+      "title": "AFFINITY DESIGNER: tutorial per principianti in italiano",
+      "date": "2023-02-15",
+      "duration": 1356,
+      "url": "https://youtu.be/cVxAPBLXAeU"
+    },
+    {
+      "video_id": "9o6SX92zb08",
+      "type": "video",
+      "title": "AFFINITY DESIGNER per DESIGN e GRAFICA VETTORIALE | Corso COMPLETO e GRATIS",
+      "date": "2023-02-15",
+      "duration": 12755,
+      "url": "https://youtu.be/9o6SX92zb08"
     },
     {
       "video_id": "PLDhDfv9Kmg1R_eHI2OgQnGw4udt_rP24a",
@@ -3640,12 +3640,12 @@
       "url": "https://youtu.be/dozrHRainMc"
     },
     {
-      "video_id": "PLDhDfv9Kmg1RlfNiaJ8McfnsFOTbJWnx5",
+      "video_id": "PLDhDfv9Kmg1RT4J2atD-KIMvJmNCKA_gM",
       "type": "playlist",
-      "title": "FAQ: tutte le domande con tutte le risposte",
+      "title": "Computer per la Content Creation",
       "date": "2023-02-03",
       "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RlfNiaJ8McfnsFOTbJWnx5"
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RT4J2atD-KIMvJmNCKA_gM"
     },
     {
       "video_id": "PLDhDfv9Kmg1TCo0w2FTUD6O6ZD97a6pJu",
@@ -3656,20 +3656,12 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TCo0w2FTUD6O6ZD97a6pJu"
     },
     {
-      "video_id": "PLDhDfv9Kmg1RT4J2atD-KIMvJmNCKA_gM",
+      "video_id": "PLDhDfv9Kmg1RlfNiaJ8McfnsFOTbJWnx5",
       "type": "playlist",
-      "title": "Computer per la Content Creation",
+      "title": "FAQ: tutte le domande con tutte le risposte",
       "date": "2023-02-03",
       "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RT4J2atD-KIMvJmNCKA_gM"
-    },
-    {
-      "video_id": "bZVutVENpHo",
-      "type": "video",
-      "title": "Come cambio inquadratura senza toccare niente? #FAQ",
-      "date": "2023-02-02",
-      "duration": 940,
-      "url": "https://youtu.be/bZVutVENpHo"
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RlfNiaJ8McfnsFOTbJWnx5"
     },
     {
       "video_id": "ggPqn3Y2Gmk",
@@ -3680,12 +3672,20 @@
       "url": "https://youtu.be/ggPqn3Y2Gmk"
     },
     {
-      "video_id": "_QJjel9zss4",
+      "video_id": "bZVutVENpHo",
       "type": "video",
-      "title": "Che cuffie con microfono uso? #FAQ",
+      "title": "Come cambio inquadratura senza toccare niente? #FAQ",
+      "date": "2023-02-02",
+      "duration": 940,
+      "url": "https://youtu.be/bZVutVENpHo"
+    },
+    {
+      "video_id": "hkTCrrvE4mM",
+      "type": "video",
+      "title": "Che computer uso per creare contenuti? #FAQ",
       "date": "2023-02-01",
-      "duration": 844,
-      "url": "https://youtu.be/_QJjel9zss4"
+      "duration": 1124,
+      "url": "https://youtu.be/hkTCrrvE4mM"
     },
     {
       "video_id": "cvEamuLktvI",
@@ -3696,20 +3696,20 @@
       "url": "https://youtu.be/cvEamuLktvI"
     },
     {
+      "video_id": "_QJjel9zss4",
+      "type": "video",
+      "title": "Che cuffie con microfono uso? #FAQ",
+      "date": "2023-02-01",
+      "duration": 844,
+      "url": "https://youtu.be/_QJjel9zss4"
+    },
+    {
       "video_id": "uE_RAfeyWII",
       "type": "video",
       "title": "Che video editor uso per montare i video? #FAQ",
       "date": "2023-02-01",
       "duration": 589,
       "url": "https://youtu.be/uE_RAfeyWII"
-    },
-    {
-      "video_id": "hkTCrrvE4mM",
-      "type": "video",
-      "title": "Che computer uso per creare contenuti? #FAQ",
-      "date": "2023-02-01",
-      "duration": 1124,
-      "url": "https://youtu.be/hkTCrrvE4mM"
     },
     {
       "video_id": "n3J3sRfw7aA",
@@ -3840,6 +3840,14 @@
       "url": "https://youtu.be/wBhOt0D9Xzk"
     },
     {
+      "video_id": "PLDhDfv9Kmg1RrQ0ikaPra7n1nfAA9FtLu",
+      "type": "playlist",
+      "title": "Sviluppo Fotografico con Alessio",
+      "date": "2022-11-30",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RrQ0ikaPra7n1nfAA9FtLu"
+    },
+    {
       "video_id": "PLDhDfv9Kmg1S_eQdhBBnVOHPU7BBiA5zb",
       "type": "playlist",
       "title": "I migliori strumenti per la produttività",
@@ -3854,14 +3862,6 @@
       "date": "2022-11-30",
       "duration": null,
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RYEc-qgWlgT15HrmxkggVC"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1RrQ0ikaPra7n1nfAA9FtLu",
-      "type": "playlist",
-      "title": "Sviluppo Fotografico con Alessio",
-      "date": "2022-11-30",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RrQ0ikaPra7n1nfAA9FtLu"
     },
     {
       "video_id": "Xuvt1df95i0",
@@ -3920,6 +3920,14 @@
       "url": "https://youtu.be/sDvqewthfDQ"
     },
     {
+      "video_id": "PLDhDfv9Kmg1TEJwp-plBlDu2n5aGCsJ-T",
+      "type": "playlist",
+      "title": "GRAFICA e DESIGN 🎨 Da ZERO a PRO con tutti i programmi!",
+      "date": "2022-10-24",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TEJwp-plBlDu2n5aGCsJ-T"
+    },
+    {
       "video_id": "PLDhDfv9Kmg1TpaTYXAAfrNIJyn7NmbitZ",
       "type": "playlist",
       "title": "Crea contenuti come un trattore",
@@ -3934,14 +3942,6 @@
       "date": "2022-10-24",
       "duration": null,
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1R0PaQ3Clp0OZ73VCq2rTnL"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1TEJwp-plBlDu2n5aGCsJ-T",
-      "type": "playlist",
-      "title": "GRAFICA e DESIGN 🎨 Da ZERO a PRO con tutti i programmi!",
-      "date": "2022-10-24",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TEJwp-plBlDu2n5aGCsJ-T"
     },
     {
       "video_id": "0t4PzXX1QA8",
@@ -4264,12 +4264,20 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1T_jo5E6R9G-HuXiezCnydt"
     },
     {
-      "video_id": "PLDhDfv9Kmg1R1BjDcgmtjg0uzbQPFBD00",
+      "video_id": "PLDhDfv9Kmg1Tdq5SSfxn-D12Q_VMnW4ht",
       "type": "playlist",
-      "title": "Airtable: corso completo",
+      "title": "Zoom: corso completo",
       "date": "2022-03-28",
       "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1R1BjDcgmtjg0uzbQPFBD00"
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Tdq5SSfxn-D12Q_VMnW4ht"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1RhiMU3DJFLyaAffv1j9C7f",
+      "type": "playlist",
+      "title": "Discord: corso completo",
+      "date": "2022-03-28",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RhiMU3DJFLyaAffv1j9C7f"
     },
     {
       "video_id": "PLDhDfv9Kmg1TTN-drLK3rCWqIPFSYZWX1",
@@ -4278,6 +4286,22 @@
       "date": "2022-03-28",
       "duration": null,
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TTN-drLK3rCWqIPFSYZWX1"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1SYmIa4l6T6jTy3hWb8gozF",
+      "type": "playlist",
+      "title": "Trello: corso completo",
+      "date": "2022-03-28",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SYmIa4l6T6jTy3hWb8gozF"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1R1BjDcgmtjg0uzbQPFBD00",
+      "type": "playlist",
+      "title": "Airtable: corso completo",
+      "date": "2022-03-28",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1R1BjDcgmtjg0uzbQPFBD00"
     },
     {
       "video_id": "PLDhDfv9Kmg1QEh4thrJW4CAn5ihtsgCDF",
@@ -4296,22 +4320,6 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TYzdUDp-Ihvnx3cHLzMFKg"
     },
     {
-      "video_id": "PLDhDfv9Kmg1Tdq5SSfxn-D12Q_VMnW4ht",
-      "type": "playlist",
-      "title": "Zoom: corso completo",
-      "date": "2022-03-28",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Tdq5SSfxn-D12Q_VMnW4ht"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1RhiMU3DJFLyaAffv1j9C7f",
-      "type": "playlist",
-      "title": "Discord: corso completo",
-      "date": "2022-03-28",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1RhiMU3DJFLyaAffv1j9C7f"
-    },
-    {
       "video_id": "PLDhDfv9Kmg1Rr8_mAC5PuvuYW5_OHjDeA",
       "type": "playlist",
       "title": "NOTION 📚 CORSO COMPLETO per gestire STUDIO, LAVORO, VITA",
@@ -4320,60 +4328,20 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Rr8_mAC5PuvuYW5_OHjDeA"
     },
     {
-      "video_id": "PLDhDfv9Kmg1SYmIa4l6T6jTy3hWb8gozF",
+      "video_id": "PLDhDfv9Kmg1S8z5nq9QR76J6dTO_rZJnb",
       "type": "playlist",
-      "title": "Trello: corso completo",
-      "date": "2022-03-28",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SYmIa4l6T6jTy3hWb8gozF"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1Sijsk2GyJkDSxT0_L5P570",
-      "type": "playlist",
-      "title": "Audacity: corso completo",
+      "title": "StreamYard: corso completo",
       "date": "2022-03-24",
       "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Sijsk2GyJkDSxT0_L5P570"
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1S8z5nq9QR76J6dTO_rZJnb"
     },
     {
-      "video_id": "PLDhDfv9Kmg1Q_pmuKspUB7fP0XQozAU6N",
+      "video_id": "PLDhDfv9Kmg1QSttTawspY1XM2bCpzamM2",
       "type": "playlist",
-      "title": "Reaper: corso completo",
+      "title": "OBS Studio: corso completo",
       "date": "2022-03-24",
       "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Q_pmuKspUB7fP0XQozAU6N"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1Sq25dYBvIq-9MEdbr1NKdk",
-      "type": "playlist",
-      "title": "HTML e CSS 🤖 il CORSO GRATIS DEFINITIVO",
-      "date": "2022-03-24",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Sq25dYBvIq-9MEdbr1NKdk"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1SasLqYkRWOHqtTpck09JTz",
-      "type": "playlist",
-      "title": "WORDPRESS per tutti! 🥇 CORSO COMPLETO e GRATIS",
-      "date": "2022-03-24",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SasLqYkRWOHqtTpck09JTz"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1Ti3vYtHshLCOsS5pUKcfYM",
-      "type": "playlist",
-      "title": "Adobe InDesign: corso completo",
-      "date": "2022-03-24",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Ti3vYtHshLCOsS5pUKcfYM"
-    },
-    {
-      "video_id": "PLDhDfv9Kmg1TGq5uZ6QNvKZMJ80zIl2OE",
-      "type": "playlist",
-      "title": "Adobe Illustrator: corso completo",
-      "date": "2022-03-24",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TGq5uZ6QNvKZMJ80zIl2OE"
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1QSttTawspY1XM2bCpzamM2"
     },
     {
       "video_id": "PLDhDfv9Kmg1SAeKmQIuqRx4tDkp5HUDAo",
@@ -4440,20 +4408,52 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TX5QJ_GlEDrNF1h_Ux-zrW"
     },
     {
-      "video_id": "PLDhDfv9Kmg1S8z5nq9QR76J6dTO_rZJnb",
+      "video_id": "PLDhDfv9Kmg1Q_pmuKspUB7fP0XQozAU6N",
       "type": "playlist",
-      "title": "StreamYard: corso completo",
+      "title": "Reaper: corso completo",
       "date": "2022-03-24",
       "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1S8z5nq9QR76J6dTO_rZJnb"
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Q_pmuKspUB7fP0XQozAU6N"
     },
     {
-      "video_id": "PLDhDfv9Kmg1QSttTawspY1XM2bCpzamM2",
+      "video_id": "PLDhDfv9Kmg1Sijsk2GyJkDSxT0_L5P570",
       "type": "playlist",
-      "title": "OBS Studio: corso completo",
+      "title": "Audacity: corso completo",
       "date": "2022-03-24",
       "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1QSttTawspY1XM2bCpzamM2"
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Sijsk2GyJkDSxT0_L5P570"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1Sq25dYBvIq-9MEdbr1NKdk",
+      "type": "playlist",
+      "title": "HTML e CSS 🤖 il CORSO GRATIS DEFINITIVO",
+      "date": "2022-03-24",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Sq25dYBvIq-9MEdbr1NKdk"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1SasLqYkRWOHqtTpck09JTz",
+      "type": "playlist",
+      "title": "WORDPRESS per tutti! 🥇 CORSO COMPLETO e GRATIS",
+      "date": "2022-03-24",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SasLqYkRWOHqtTpck09JTz"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1Ti3vYtHshLCOsS5pUKcfYM",
+      "type": "playlist",
+      "title": "Adobe InDesign: corso completo",
+      "date": "2022-03-24",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Ti3vYtHshLCOsS5pUKcfYM"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1TGq5uZ6QNvKZMJ80zIl2OE",
+      "type": "playlist",
+      "title": "Adobe Illustrator: corso completo",
+      "date": "2022-03-24",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TGq5uZ6QNvKZMJ80zIl2OE"
     },
     {
       "video_id": "IuihZ6HtSQY",
@@ -4840,20 +4840,20 @@
       "url": "https://youtu.be/1H0bJPwD8Go"
     },
     {
-      "video_id": "PLDhDfv9Kmg1QlLc_o74LXYtC9cmAAK8fx",
-      "type": "playlist",
-      "title": "Sportello Creator",
-      "date": "2021-12-09",
-      "duration": null,
-      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1QlLc_o74LXYtC9cmAAK8fx"
-    },
-    {
       "video_id": "PLDhDfv9Kmg1SwgKEn06GPxmRBSUDRFcS1",
       "type": "playlist",
       "title": "Creator 4 Creator",
       "date": "2021-12-09",
       "duration": null,
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SwgKEn06GPxmRBSUDRFcS1"
+    },
+    {
+      "video_id": "PLDhDfv9Kmg1QlLc_o74LXYtC9cmAAK8fx",
+      "type": "playlist",
+      "title": "Sportello Creator",
+      "date": "2021-12-09",
+      "duration": null,
+      "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1QlLc_o74LXYtC9cmAAK8fx"
     },
     {
       "video_id": "RgCg2GCKgHQ",
@@ -7416,20 +7416,20 @@
       "url": "https://youtu.be/S9xeI5cLKdA"
     },
     {
-      "video_id": "F9_K-XzPXJc",
-      "type": "video",
-      "title": "Faccio cose, creo contenuti | Ecco come lavoro",
-      "date": "2020-05-16",
-      "duration": 8783,
-      "url": "https://youtu.be/F9_K-XzPXJc"
-    },
-    {
       "video_id": "TZAWQFd85Po",
       "type": "video",
       "title": "OBS Studio: NON registrare in MP4! Ecco il formato migliore.",
       "date": "2020-05-16",
       "duration": 515,
       "url": "https://youtu.be/TZAWQFd85Po"
+    },
+    {
+      "video_id": "F9_K-XzPXJc",
+      "type": "video",
+      "title": "Faccio cose, creo contenuti | Ecco come lavoro",
+      "date": "2020-05-16",
+      "duration": 8783,
+      "url": "https://youtu.be/F9_K-XzPXJc"
     },
     {
       "video_id": "ZKQihMd4nns",
@@ -7440,20 +7440,20 @@
       "url": "https://youtu.be/ZKQihMd4nns"
     },
     {
-      "video_id": "s83OSsX_jXI",
-      "type": "video",
-      "title": "Intervista su come fare un'intervista",
-      "date": "2020-05-13",
-      "duration": 4789,
-      "url": "https://youtu.be/s83OSsX_jXI"
-    },
-    {
       "video_id": "IdmkSaRviQ8",
       "type": "video",
       "title": "SEXTING: guida al sesso a distanza soddisfacente e sicuro | con Marvi Santamaria",
       "date": "2020-05-13",
       "duration": 2539,
       "url": "https://youtu.be/IdmkSaRviQ8"
+    },
+    {
+      "video_id": "s83OSsX_jXI",
+      "type": "video",
+      "title": "Intervista su come fare un'intervista",
+      "date": "2020-05-13",
+      "duration": 4789,
+      "url": "https://youtu.be/s83OSsX_jXI"
     },
     {
       "video_id": "SxC8XdwSVG4",
@@ -7464,20 +7464,20 @@
       "url": "https://youtu.be/SxC8XdwSVG4"
     },
     {
-      "video_id": "CyM11_PXbaI",
-      "type": "video",
-      "title": "Dirette facili con StreamYard | TUTORIAL COMPLETO",
-      "date": "2020-05-09",
-      "duration": 2357,
-      "url": "https://youtu.be/CyM11_PXbaI"
-    },
-    {
       "video_id": "Q6BytD2aGX4",
       "type": "video",
       "title": "Colori migliori in OBS Studio: la color correction coi LUT",
       "date": "2020-05-09",
       "duration": 1954,
       "url": "https://youtu.be/Q6BytD2aGX4"
+    },
+    {
+      "video_id": "CyM11_PXbaI",
+      "type": "video",
+      "title": "Dirette facili con StreamYard | TUTORIAL COMPLETO",
+      "date": "2020-05-09",
+      "duration": 2357,
+      "url": "https://youtu.be/CyM11_PXbaI"
     },
     {
       "video_id": "ydIqgy3YGWo",
@@ -7504,12 +7504,12 @@
       "url": "https://youtu.be/-v8q73TxFMo"
     },
     {
-      "video_id": "KsB9EV13s0E",
+      "video_id": "rxh8kp2GnpQ",
       "type": "video",
-      "title": "COME FUNZIONA TIK TOK: tutto quello che volevi sapere (e non hai mai osato chiedere)",
+      "title": "Un computer da Youtuber: scegliere i componenti | con @MoreThanTech",
       "date": "2020-05-06",
-      "duration": 1703,
-      "url": "https://youtu.be/KsB9EV13s0E"
+      "duration": 5626,
+      "url": "https://youtu.be/rxh8kp2GnpQ"
     },
     {
       "video_id": "nlE9yowVffU",
@@ -7520,12 +7520,12 @@
       "url": "https://youtu.be/nlE9yowVffU"
     },
     {
-      "video_id": "rxh8kp2GnpQ",
+      "video_id": "KsB9EV13s0E",
       "type": "video",
-      "title": "Un computer da Youtuber: scegliere i componenti | con @MoreThanTech",
+      "title": "COME FUNZIONA TIK TOK: tutto quello che volevi sapere (e non hai mai osato chiedere)",
       "date": "2020-05-06",
-      "duration": 5626,
-      "url": "https://youtu.be/rxh8kp2GnpQ"
+      "duration": 1703,
+      "url": "https://youtu.be/KsB9EV13s0E"
     },
     {
       "video_id": "NxLR9NrklDE",
@@ -7560,12 +7560,12 @@
       "url": "https://youtu.be/Q8ZBU1NWxqE"
     },
     {
-      "video_id": "OydJPcJcK0M",
+      "video_id": "rHDdloMPtfk",
       "type": "video",
-      "title": "Fare una diretta con un video già registrato | OBS Studio",
+      "title": "NASCONDERE OBS STUDIO: registrare lo schermo senza mostrarlo (effetto matrioska)",
       "date": "2020-04-28",
-      "duration": 1152,
-      "url": "https://youtu.be/OydJPcJcK0M"
+      "duration": 532,
+      "url": "https://youtu.be/rHDdloMPtfk"
     },
     {
       "video_id": "C--bJ1P4bLg",
@@ -7576,12 +7576,12 @@
       "url": "https://youtu.be/C--bJ1P4bLg"
     },
     {
-      "video_id": "rHDdloMPtfk",
+      "video_id": "OydJPcJcK0M",
       "type": "video",
-      "title": "NASCONDERE OBS STUDIO: registrare lo schermo senza mostrarlo (effetto matrioska)",
+      "title": "Fare una diretta con un video già registrato | OBS Studio",
       "date": "2020-04-28",
-      "duration": 532,
-      "url": "https://youtu.be/rHDdloMPtfk"
+      "duration": 1152,
+      "url": "https://youtu.be/OydJPcJcK0M"
     },
     {
       "video_id": "MQzy8i1HuoY",
@@ -7640,14 +7640,6 @@
       "url": "https://youtu.be/fjWCuzSvh_I"
     },
     {
-      "video_id": "ZTSdxmtUX9o",
-      "type": "video",
-      "title": "Mettere dei marcatori per indicare momenti precisi, con Audacity",
-      "date": "2020-04-09",
-      "duration": 297,
-      "url": "https://youtu.be/ZTSdxmtUX9o"
-    },
-    {
       "video_id": "lF3WJxKGrdg",
       "type": "video",
       "title": "Separare le tracce audio, in OBS Studio (video + podcast)",
@@ -7656,12 +7648,12 @@
       "url": "https://youtu.be/lF3WJxKGrdg"
     },
     {
-      "video_id": "Dpv1yUu99LQ",
+      "video_id": "ZTSdxmtUX9o",
       "type": "video",
-      "title": "Modificare le scene di OBS Studio di nascosto: la modalità studio",
-      "date": "2020-04-07",
-      "duration": 564,
-      "url": "https://youtu.be/Dpv1yUu99LQ"
+      "title": "Mettere dei marcatori per indicare momenti precisi, con Audacity",
+      "date": "2020-04-09",
+      "duration": 297,
+      "url": "https://youtu.be/ZTSdxmtUX9o"
     },
     {
       "video_id": "Lhw3a7-JCmA",
@@ -7670,6 +7662,14 @@
       "date": "2020-04-07",
       "duration": 1718,
       "url": "https://youtu.be/Lhw3a7-JCmA"
+    },
+    {
+      "video_id": "Dpv1yUu99LQ",
+      "type": "video",
+      "title": "Modificare le scene di OBS Studio di nascosto: la modalità studio",
+      "date": "2020-04-07",
+      "duration": 564,
+      "url": "https://youtu.be/Dpv1yUu99LQ"
     },
     {
       "video_id": "YgSGy0RhBbU",
@@ -7776,20 +7776,20 @@
       "url": "https://youtu.be/D9IckJtKeQ0"
     },
     {
-      "video_id": "tocgkAy4s_g",
-      "type": "video",
-      "title": "Zoom Meeting in Italiano: si può cambiare lingua?",
-      "date": "2020-03-26",
-      "duration": 208,
-      "url": "https://youtu.be/tocgkAy4s_g"
-    },
-    {
       "video_id": "dFKZ40cnU1E",
       "type": "video",
       "title": "Registrare chiamate come se si fosse nella stessa stanza (Zencastr)",
       "date": "2020-03-26",
       "duration": 1566,
       "url": "https://youtu.be/dFKZ40cnU1E"
+    },
+    {
+      "video_id": "tocgkAy4s_g",
+      "type": "video",
+      "title": "Zoom Meeting in Italiano: si può cambiare lingua?",
+      "date": "2020-03-26",
+      "duration": 208,
+      "url": "https://youtu.be/tocgkAy4s_g"
     },
     {
       "video_id": "8DZJcM_9E0w",
@@ -7816,20 +7816,20 @@
       "url": "https://youtu.be/g3WdkDiwnVg"
     },
     {
-      "video_id": "L3dQwyN0Cqw",
-      "type": "video",
-      "title": "Tricky Towers | Videogiochi papà-figlia",
-      "date": "2020-03-20",
-      "duration": 589,
-      "url": "https://youtu.be/L3dQwyN0Cqw"
-    },
-    {
       "video_id": "l5Ai2CmetVg",
       "type": "video",
       "title": "Spelunky | Videogiochi papà-figlia",
       "date": "2020-03-20",
       "duration": 983,
       "url": "https://youtu.be/l5Ai2CmetVg"
+    },
+    {
+      "video_id": "L3dQwyN0Cqw",
+      "type": "video",
+      "title": "Tricky Towers | Videogiochi papà-figlia",
+      "date": "2020-03-20",
+      "duration": 589,
+      "url": "https://youtu.be/L3dQwyN0Cqw"
     },
     {
       "video_id": "PAMVmndUNRk",
@@ -7840,14 +7840,6 @@
       "url": "https://youtu.be/PAMVmndUNRk"
     },
     {
-      "video_id": "EYzlStwL7zo",
-      "type": "video",
-      "title": "Registrare lo schermo FACILMENTE con Loom",
-      "date": "2020-03-18",
-      "duration": 1837,
-      "url": "https://youtu.be/EYzlStwL7zo"
-    },
-    {
       "video_id": "JwIkDBVTOVI",
       "type": "video",
       "title": "Bisogno di andare Offtopic | con Andrea Cervone di Offtopico",
@@ -7856,12 +7848,20 @@
       "url": "https://youtu.be/JwIkDBVTOVI"
     },
     {
-      "video_id": "hCifATWHgMM",
+      "video_id": "EYzlStwL7zo",
       "type": "video",
-      "title": "Google Meet per video conferenze didattiche e di lavoro (Gsuite)",
+      "title": "Registrare lo schermo FACILMENTE con Loom",
+      "date": "2020-03-18",
+      "duration": 1837,
+      "url": "https://youtu.be/EYzlStwL7zo"
+    },
+    {
+      "video_id": "gbuzf7jDL1I",
+      "type": "video",
+      "title": "Proteggere i giovani dalle insidie di internet",
       "date": "2020-03-17",
-      "duration": 1838,
-      "url": "https://youtu.be/hCifATWHgMM"
+      "duration": 1089,
+      "url": "https://youtu.be/gbuzf7jDL1I"
     },
     {
       "video_id": "u8Jur0pmZpc",
@@ -7872,12 +7872,12 @@
       "url": "https://youtu.be/u8Jur0pmZpc"
     },
     {
-      "video_id": "gbuzf7jDL1I",
+      "video_id": "hCifATWHgMM",
       "type": "video",
-      "title": "Proteggere i giovani dalle insidie di internet",
+      "title": "Google Meet per video conferenze didattiche e di lavoro (Gsuite)",
       "date": "2020-03-17",
-      "duration": 1089,
-      "url": "https://youtu.be/gbuzf7jDL1I"
+      "duration": 1838,
+      "url": "https://youtu.be/hCifATWHgMM"
     },
     {
       "video_id": "bjD6_21cxpw",
@@ -7904,14 +7904,6 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1TiifxqqdyAb0rpsRlh6mF3"
     },
     {
-      "video_id": "V6K0uX3zy0w",
-      "type": "video",
-      "title": "Come metto il faccione nel cerchio, in OBS Studio",
-      "date": "2020-03-13",
-      "duration": 597,
-      "url": "https://youtu.be/V6K0uX3zy0w"
-    },
-    {
       "video_id": "x-vRIL_keEM",
       "type": "video",
       "title": "OBS Studio: inviare video verso Skype, Zoom, etc (plugin Virtual Cam)",
@@ -7920,12 +7912,12 @@
       "url": "https://youtu.be/x-vRIL_keEM"
     },
     {
-      "video_id": "-7vLUnPUdIM",
+      "video_id": "V6K0uX3zy0w",
       "type": "video",
-      "title": "Cambiare, per durare di più | con Fabio Bruno di Start Me Up",
-      "date": "2020-03-12",
-      "duration": 4681,
-      "url": "https://youtu.be/-7vLUnPUdIM"
+      "title": "Come metto il faccione nel cerchio, in OBS Studio",
+      "date": "2020-03-13",
+      "duration": 597,
+      "url": "https://youtu.be/V6K0uX3zy0w"
     },
     {
       "video_id": "bYpniNDhYdw",
@@ -7934,6 +7926,14 @@
       "date": "2020-03-12",
       "duration": 2486,
       "url": "https://youtu.be/bYpniNDhYdw"
+    },
+    {
+      "video_id": "-7vLUnPUdIM",
+      "type": "video",
+      "title": "Cambiare, per durare di più | con Fabio Bruno di Start Me Up",
+      "date": "2020-03-12",
+      "duration": 4681,
+      "url": "https://youtu.be/-7vLUnPUdIM"
     },
     {
       "video_id": "Caao7acaRZc",
@@ -7960,6 +7960,14 @@
       "url": "https://youtu.be/p_WsOq1NMeM"
     },
     {
+      "video_id": "9g9WWgC3DuY",
+      "type": "video",
+      "title": "Tenere lezioni a distanza con Skype",
+      "date": "2020-03-07",
+      "duration": 1286,
+      "url": "https://youtu.be/9g9WWgC3DuY"
+    },
+    {
       "video_id": "LCh3RrGGXK0",
       "type": "video",
       "title": "Videolezioni: come registrarle (e mandarle in diretta su Youtube) con OBS Studio",
@@ -7974,14 +7982,6 @@
       "date": "2020-03-07",
       "duration": 1736,
       "url": "https://youtu.be/384Pw8Vz9dw"
-    },
-    {
-      "video_id": "9g9WWgC3DuY",
-      "type": "video",
-      "title": "Tenere lezioni a distanza con Skype",
-      "date": "2020-03-07",
-      "duration": 1286,
-      "url": "https://youtu.be/9g9WWgC3DuY"
     },
     {
       "video_id": "PLDhDfv9Kmg1R0BuYHVM_3AZN4lla-zAps",
@@ -8112,12 +8112,12 @@
       "url": "https://youtu.be/YkKXWL2a4QI"
     },
     {
-      "video_id": "pfc2kqwPV8k",
+      "video_id": "JP6FogDfcoo",
       "type": "video",
-      "title": "Gestire lo stress mentale con la mindfulness",
+      "title": "Mal di schiena al lavoro? Sedentarietà e come muoversi di più",
       "date": "2020-01-07",
-      "duration": 4309,
-      "url": "https://youtu.be/pfc2kqwPV8k"
+      "duration": 5143,
+      "url": "https://youtu.be/JP6FogDfcoo"
     },
     {
       "video_id": "NRifv9ZLTP0",
@@ -8128,20 +8128,20 @@
       "url": "https://youtu.be/NRifv9ZLTP0"
     },
     {
-      "video_id": "JP6FogDfcoo",
-      "type": "video",
-      "title": "Mal di schiena al lavoro? Sedentarietà e come muoversi di più",
-      "date": "2020-01-07",
-      "duration": 5143,
-      "url": "https://youtu.be/JP6FogDfcoo"
-    },
-    {
       "video_id": "c1R-JC8jmmQ",
       "type": "video",
       "title": "Come gestire il tempo e raggiungere gli obiettivi",
       "date": "2020-01-07",
       "duration": 4829,
       "url": "https://youtu.be/c1R-JC8jmmQ"
+    },
+    {
+      "video_id": "pfc2kqwPV8k",
+      "type": "video",
+      "title": "Gestire lo stress mentale con la mindfulness",
+      "date": "2020-01-07",
+      "duration": 4309,
+      "url": "https://youtu.be/pfc2kqwPV8k"
     },
     {
       "video_id": "PLDhDfv9Kmg1Sfu4wij2nvIkk4BbLT7acg",
@@ -8240,20 +8240,20 @@
       "url": "https://youtu.be/V4VRZJ2Rwrk"
     },
     {
-      "video_id": "zm8tjuFK7Cc",
-      "type": "video",
-      "title": "TRELLO: automazioni con Butler e Template (GUIDA PRO)",
-      "date": "2019-11-21",
-      "duration": 3913,
-      "url": "https://youtu.be/zm8tjuFK7Cc"
-    },
-    {
       "video_id": "58lnzylvflE",
       "type": "video",
       "title": "Come creare una Web Radio: Shoutcast, RadioDJ, Butt | CORSO COMPLETO",
       "date": "2019-11-21",
       "duration": 14409,
       "url": "https://youtu.be/58lnzylvflE"
+    },
+    {
+      "video_id": "zm8tjuFK7Cc",
+      "type": "video",
+      "title": "TRELLO: automazioni con Butler e Template (GUIDA PRO)",
+      "date": "2019-11-21",
+      "duration": 3913,
+      "url": "https://youtu.be/zm8tjuFK7Cc"
     },
     {
       "video_id": "QoJsx-CtcP0",
@@ -8320,20 +8320,20 @@
       "url": "https://youtu.be/rWLQTjFVgVY"
     },
     {
-      "video_id": "Mfm9dCSHDQQ",
-      "type": "video",
-      "title": "Chitarra Facile raccontata dal suo creatore, David Carelse",
-      "date": "2019-10-17",
-      "duration": 4794,
-      "url": "https://youtu.be/Mfm9dCSHDQQ"
-    },
-    {
       "video_id": "5AN7ollKgH0",
       "type": "video",
       "title": "Sesso? Sì, grazie | con Maximiliano Ulivieri",
       "date": "2019-10-17",
       "duration": 5624,
       "url": "https://youtu.be/5AN7ollKgH0"
+    },
+    {
+      "video_id": "Mfm9dCSHDQQ",
+      "type": "video",
+      "title": "Chitarra Facile raccontata dal suo creatore, David Carelse",
+      "date": "2019-10-17",
+      "duration": 4794,
+      "url": "https://youtu.be/Mfm9dCSHDQQ"
     },
     {
       "video_id": "r_aZqfX4pCg",
@@ -8376,20 +8376,20 @@
       "url": "https://youtu.be/AAZ3zB8fFwo"
     },
     {
-      "video_id": "-ulu2MjOYoI",
-      "type": "video",
-      "title": "Come riconoscere i font di un sito web, con Fontface Ninja",
-      "date": "2019-09-20",
-      "duration": 279,
-      "url": "https://youtu.be/-ulu2MjOYoI"
-    },
-    {
       "video_id": "v4EMxxARxO4",
       "type": "video",
       "title": "Registrare lo schermo del computer con OBS Studio",
       "date": "2019-09-20",
       "duration": 1020,
       "url": "https://youtu.be/v4EMxxARxO4"
+    },
+    {
+      "video_id": "-ulu2MjOYoI",
+      "type": "video",
+      "title": "Come riconoscere i font di un sito web, con Fontface Ninja",
+      "date": "2019-09-20",
+      "duration": 279,
+      "url": "https://youtu.be/-ulu2MjOYoI"
     },
     {
       "video_id": "Oo8Oqfo0NiE",
@@ -8448,12 +8448,12 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1Q_LY9AZBVnO_s2Z58QlTXG"
     },
     {
-      "video_id": "7EYIgqNJE2I",
+      "video_id": "-KutIsiyuNs",
       "type": "video",
-      "title": "Come scegliere la facoltà universitaria? Facciamo un po' di orientamento scolastico",
+      "title": "Il metodo GETTING THINGS DONE per fare più cose in meno tempo",
       "date": "2019-08-22",
-      "duration": 1691,
-      "url": "https://youtu.be/7EYIgqNJE2I"
+      "duration": 5596,
+      "url": "https://youtu.be/-KutIsiyuNs"
     },
     {
       "video_id": "jcv86IIO3Us",
@@ -8464,20 +8464,20 @@
       "url": "https://youtu.be/jcv86IIO3Us"
     },
     {
+      "video_id": "7EYIgqNJE2I",
+      "type": "video",
+      "title": "Come scegliere la facoltà universitaria? Facciamo un po' di orientamento scolastico",
+      "date": "2019-08-22",
+      "duration": 1691,
+      "url": "https://youtu.be/7EYIgqNJE2I"
+    },
+    {
       "video_id": "U61ei5OVLI8",
       "type": "video",
       "title": "Consigli per cercare lavoro: mentalità e strategia",
       "date": "2019-08-22",
       "duration": 3394,
       "url": "https://youtu.be/U61ei5OVLI8"
-    },
-    {
-      "video_id": "-KutIsiyuNs",
-      "type": "video",
-      "title": "Il metodo GETTING THINGS DONE per fare più cose in meno tempo",
-      "date": "2019-08-22",
-      "duration": 5596,
-      "url": "https://youtu.be/-KutIsiyuNs"
     },
     {
       "video_id": "2S958rH1LEI",
@@ -8504,20 +8504,20 @@
       "url": "https://youtu.be/MQDngX3w93o"
     },
     {
-      "video_id": "Xc79WLnG00w",
-      "type": "video",
-      "title": "Come cancellarsi da Facebook",
-      "date": "2019-08-09",
-      "duration": 174,
-      "url": "https://youtu.be/Xc79WLnG00w"
-    },
-    {
       "video_id": "5cgwfEwiWFY",
       "type": "video",
       "title": "AGGIORNAMENTO TELEGRAM: messaggi silenziosi, gruppi lenti, emoji animate",
       "date": "2019-08-09",
       "duration": 799,
       "url": "https://youtu.be/5cgwfEwiWFY"
+    },
+    {
+      "video_id": "Xc79WLnG00w",
+      "type": "video",
+      "title": "Come cancellarsi da Facebook",
+      "date": "2019-08-09",
+      "duration": 174,
+      "url": "https://youtu.be/Xc79WLnG00w"
     },
     {
       "video_id": "AMqdnFmX7-E",
@@ -8600,6 +8600,14 @@
       "url": "https://youtu.be/DCrb8cZSceE"
     },
     {
+      "video_id": "AFvFEI4Die0",
+      "type": "video",
+      "title": "Non mettere la propria dieta digitale in mano a un algoritmo",
+      "date": "2019-07-07",
+      "duration": 1326,
+      "url": "https://youtu.be/AFvFEI4Die0"
+    },
+    {
       "video_id": "qT1GpkMflOA",
       "type": "video",
       "title": "RSS.app: trasformare qualsiasi profilo social in un Feed RSS",
@@ -8614,14 +8622,6 @@
       "date": "2019-07-07",
       "duration": 277,
       "url": "https://youtu.be/Hu3OeXRbuKc"
-    },
-    {
-      "video_id": "AFvFEI4Die0",
-      "type": "video",
-      "title": "Non mettere la propria dieta digitale in mano a un algoritmo",
-      "date": "2019-07-07",
-      "duration": 1326,
-      "url": "https://youtu.be/AFvFEI4Die0"
     },
     {
       "video_id": "iLVQDTPJKxI",
@@ -8672,12 +8672,12 @@
       "url": "https://youtu.be/1HfM5zn3Y0M"
     },
     {
-      "video_id": "5xhP7qIe_rE",
+      "video_id": "xrlgyRUdNxg",
       "type": "video",
-      "title": "Telegra.ph: scrivere articoli facilmente integrati con Telegram",
+      "title": "Creare grafiche per i Social Network, online, gratis, con Canva",
       "date": "2019-06-29",
-      "duration": 573,
-      "url": "https://youtu.be/5xhP7qIe_rE"
+      "duration": 584,
+      "url": "https://youtu.be/xrlgyRUdNxg"
     },
     {
       "video_id": "rHTDO9FbYP0",
@@ -8688,12 +8688,12 @@
       "url": "https://youtu.be/rHTDO9FbYP0"
     },
     {
-      "video_id": "xrlgyRUdNxg",
+      "video_id": "5xhP7qIe_rE",
       "type": "video",
-      "title": "Creare grafiche per i Social Network, online, gratis, con Canva",
+      "title": "Telegra.ph: scrivere articoli facilmente integrati con Telegram",
       "date": "2019-06-29",
-      "duration": 584,
-      "url": "https://youtu.be/xrlgyRUdNxg"
+      "duration": 573,
+      "url": "https://youtu.be/5xhP7qIe_rE"
     },
     {
       "video_id": "lLnpilHCg74",
@@ -8702,6 +8702,14 @@
       "date": "2019-06-28",
       "duration": 1067,
       "url": "https://youtu.be/lLnpilHCg74"
+    },
+    {
+      "video_id": "zsLsrImlnwQ",
+      "type": "video",
+      "title": "Registrare lo schermo del computer, senza installare programmi",
+      "date": "2019-06-25",
+      "duration": 369,
+      "url": "https://youtu.be/zsLsrImlnwQ"
     },
     {
       "video_id": "DbehXg4uWow",
@@ -8720,22 +8728,6 @@
       "url": "https://youtu.be/F8nu4BITs3o"
     },
     {
-      "video_id": "zsLsrImlnwQ",
-      "type": "video",
-      "title": "Registrare lo schermo del computer, senza installare programmi",
-      "date": "2019-06-25",
-      "duration": 369,
-      "url": "https://youtu.be/zsLsrImlnwQ"
-    },
-    {
-      "video_id": "py547lsOnlQ",
-      "type": "video",
-      "title": "Come essere persone migliori - ehm - grazie a un'app",
-      "date": "2019-06-21",
-      "duration": 454,
-      "url": "https://youtu.be/py547lsOnlQ"
-    },
-    {
       "video_id": "Ib7mzeS10cA",
       "type": "video",
       "title": "Paletton: trovare i colori abbinati ad un progetto",
@@ -8750,6 +8742,14 @@
       "date": "2019-06-21",
       "duration": 463,
       "url": "https://youtu.be/AkPTsxO5tPQ"
+    },
+    {
+      "video_id": "py547lsOnlQ",
+      "type": "video",
+      "title": "Come essere persone migliori - ehm - grazie a un'app",
+      "date": "2019-06-21",
+      "duration": 454,
+      "url": "https://youtu.be/py547lsOnlQ"
     },
     {
       "video_id": "PLDhDfv9Kmg1THtClJ3vzOu8lJjxq0q9tQ",
@@ -8792,20 +8792,20 @@
       "url": "https://youtube.com/playlist?list=PLDhDfv9Kmg1SLsIN0YgKa5kOK6wIZucl_"
     },
     {
-      "video_id": "sjexPf_fcwg",
-      "type": "video",
-      "title": "Monitorare lo storico dei prezzi Amazon (e trovare \"vere\" offerte)",
-      "date": "2019-06-18",
-      "duration": 579,
-      "url": "https://youtu.be/sjexPf_fcwg"
-    },
-    {
       "video_id": "tlLGDmbdv2o",
       "type": "video",
       "title": "Come installare le estensioni Chrome (e perchè dovrei farlo)",
       "date": "2019-06-18",
       "duration": 575,
       "url": "https://youtu.be/tlLGDmbdv2o"
+    },
+    {
+      "video_id": "sjexPf_fcwg",
+      "type": "video",
+      "title": "Monitorare lo storico dei prezzi Amazon (e trovare \"vere\" offerte)",
+      "date": "2019-06-18",
+      "duration": 579,
+      "url": "https://youtu.be/sjexPf_fcwg"
     },
     {
       "video_id": "hfe8T3FV22Q",
@@ -8838,6 +8838,14 @@
       "date": "2019-06-12",
       "duration": 542,
       "url": "https://youtu.be/zhelARe4ubM"
+    },
+    {
+      "video_id": "9DOCxfu6uPo",
+      "type": "video",
+      "title": "Scrivere meglio con un editor di testo minimalista",
+      "date": "2019-06-01",
+      "duration": 245,
+      "url": "https://youtu.be/9DOCxfu6uPo"
     },
     {
       "video_id": "H03XKfN776c",
@@ -8928,14 +8936,6 @@
       "url": "https://youtu.be/D-YLGqDOYa0"
     },
     {
-      "video_id": "9DOCxfu6uPo",
-      "type": "video",
-      "title": "Scrivere meglio con un editor di testo minimalista",
-      "date": "2019-06-01",
-      "duration": 245,
-      "url": "https://youtu.be/9DOCxfu6uPo"
-    },
-    {
       "video_id": "zJ4BQJqlEGQ",
       "type": "video",
       "title": "Aggiornamento Telegram del 31 Maggio 2019: tutte le novità",
@@ -8950,14 +8950,6 @@
       "date": "2019-06-01",
       "duration": 376,
       "url": "https://youtu.be/dSS0wCbvLFc"
-    },
-    {
-      "video_id": "3Xz9obSuPzg",
-      "type": "video",
-      "title": "Lavorare in piedi o camminando per essere più produttivi",
-      "date": "2019-05-30",
-      "duration": 592,
-      "url": "https://youtu.be/3Xz9obSuPzg"
     },
     {
       "video_id": "j2udS9XEBMQ",
@@ -8976,6 +8968,14 @@
       "url": "https://youtu.be/DZgx1hdWyRI"
     },
     {
+      "video_id": "3Xz9obSuPzg",
+      "type": "video",
+      "title": "Lavorare in piedi o camminando per essere più produttivi",
+      "date": "2019-05-30",
+      "duration": 592,
+      "url": "https://youtu.be/3Xz9obSuPzg"
+    },
+    {
       "video_id": "TqqBcKA-CfE",
       "type": "video",
       "title": "Un editor video professionale, gratis: DaVinci Resolve",
@@ -8984,12 +8984,12 @@
       "url": "https://youtu.be/TqqBcKA-CfE"
     },
     {
-      "video_id": "8yDP5TGvOvU",
+      "video_id": "MPuw97GQi-Q",
       "type": "video",
-      "title": "Telegram: perchè è la mia applicazione preferita",
+      "title": "Trovare il dominio giusto (e libero), con Domainr",
       "date": "2019-05-26",
-      "duration": 594,
-      "url": "https://youtu.be/8yDP5TGvOvU"
+      "duration": 297,
+      "url": "https://youtu.be/MPuw97GQi-Q"
     },
     {
       "video_id": "DKJBH3Vbo3Y",
@@ -9000,12 +9000,12 @@
       "url": "https://youtu.be/DKJBH3Vbo3Y"
     },
     {
-      "video_id": "MPuw97GQi-Q",
+      "video_id": "8yDP5TGvOvU",
       "type": "video",
-      "title": "Trovare il dominio giusto (e libero), con Domainr",
+      "title": "Telegram: perchè è la mia applicazione preferita",
       "date": "2019-05-26",
-      "duration": 297,
-      "url": "https://youtu.be/MPuw97GQi-Q"
+      "duration": 594,
+      "url": "https://youtu.be/8yDP5TGvOvU"
     },
     {
       "video_id": "bhC6LF3e6xo",
@@ -9080,20 +9080,20 @@
       "url": "https://youtu.be/23I0qgPaWfE"
     },
     {
-      "video_id": "h6P29WynFIw",
-      "type": "video",
-      "title": "Creare un sito web monopagina (molto) facilmente, con Carrd",
-      "date": "2019-05-15",
-      "duration": 421,
-      "url": "https://youtu.be/h6P29WynFIw"
-    },
-    {
       "video_id": "_T16ITCDxA4",
       "type": "video",
       "title": "Spendere tempo oggi per risparmiarlo domani?",
       "date": "2019-05-15",
       "duration": 516,
       "url": "https://youtu.be/_T16ITCDxA4"
+    },
+    {
+      "video_id": "h6P29WynFIw",
+      "type": "video",
+      "title": "Creare un sito web monopagina (molto) facilmente, con Carrd",
+      "date": "2019-05-15",
+      "duration": 421,
+      "url": "https://youtu.be/h6P29WynFIw"
     },
     {
       "video_id": "AaRh8JaEuI0",
@@ -9104,20 +9104,20 @@
       "url": "https://youtu.be/AaRh8JaEuI0"
     },
     {
-      "video_id": "Ea-bd3cUaSc",
-      "type": "video",
-      "title": "Verificare la disponibilità di uno username su tutti i social, con un click",
-      "date": "2019-05-07",
-      "duration": 246,
-      "url": "https://youtu.be/Ea-bd3cUaSc"
-    },
-    {
       "video_id": "7joAXpnrVXM",
       "type": "video",
       "title": "Gmail: invio posticipato delle e-mail",
       "date": "2019-05-07",
       "duration": 278,
       "url": "https://youtu.be/7joAXpnrVXM"
+    },
+    {
+      "video_id": "Ea-bd3cUaSc",
+      "type": "video",
+      "title": "Verificare la disponibilità di uno username su tutti i social, con un click",
+      "date": "2019-05-07",
+      "duration": 246,
+      "url": "https://youtu.be/Ea-bd3cUaSc"
     },
     {
       "video_id": "Rf5HG1nV1-c",
@@ -9128,28 +9128,20 @@
       "url": "https://youtu.be/Rf5HG1nV1-c"
     },
     {
+      "video_id": "AX4peRvVmdQ",
+      "type": "video",
+      "title": "Monotasking per essere più produttivi",
+      "date": "2019-05-04",
+      "duration": 525,
+      "url": "https://youtu.be/AX4peRvVmdQ"
+    },
+    {
       "video_id": "T-nnFFWyHvY",
       "type": "video",
       "title": "Dove trovare font gratuiti per il tuo progetto",
       "date": "2019-05-04",
       "duration": 539,
       "url": "https://youtu.be/T-nnFFWyHvY"
-    },
-    {
-      "video_id": "ruJQx6Cwqw8",
-      "type": "video",
-      "title": "Rimuovere lo sfondo da un'immagine, automaticamente con Remove.bg",
-      "date": "2019-05-04",
-      "duration": 276,
-      "url": "https://youtu.be/ruJQx6Cwqw8"
-    },
-    {
-      "video_id": "ehEVuWdCRh0",
-      "type": "video",
-      "title": "Semplificare Gmail con l'estensione per Chrome/Firefox \"Simplify Gmail\"",
-      "date": "2019-05-04",
-      "duration": 413,
-      "url": "https://youtu.be/ehEVuWdCRh0"
     },
     {
       "video_id": "ft5fZHjSbBM",
@@ -9160,12 +9152,20 @@
       "url": "https://youtu.be/ft5fZHjSbBM"
     },
     {
-      "video_id": "AX4peRvVmdQ",
+      "video_id": "ehEVuWdCRh0",
       "type": "video",
-      "title": "Monotasking per essere più produttivi",
+      "title": "Semplificare Gmail con l'estensione per Chrome/Firefox \"Simplify Gmail\"",
       "date": "2019-05-04",
-      "duration": 525,
-      "url": "https://youtu.be/AX4peRvVmdQ"
+      "duration": 413,
+      "url": "https://youtu.be/ehEVuWdCRh0"
+    },
+    {
+      "video_id": "ruJQx6Cwqw8",
+      "type": "video",
+      "title": "Rimuovere lo sfondo da un'immagine, automaticamente con Remove.bg",
+      "date": "2019-05-04",
+      "duration": 276,
+      "url": "https://youtu.be/ruJQx6Cwqw8"
     },
     {
       "video_id": "oz12EcQ7DAI",
@@ -9176,20 +9176,20 @@
       "url": "https://youtu.be/oz12EcQ7DAI"
     },
     {
-      "video_id": "7nqtnVMOtV0",
-      "type": "video",
-      "title": "Doppiatore e podcaster (seconda parte) | con Filippo Carrozzo di Fiabe in Carrozza",
-      "date": "2018-11-07",
-      "duration": 989,
-      "url": "https://youtu.be/7nqtnVMOtV0"
-    },
-    {
       "video_id": "rWRy08LEgQY",
       "type": "video",
       "title": "Creare una Web Radio | con Manuel Rosini di Juice Radio Italia",
       "date": "2018-11-07",
       "duration": 6001,
       "url": "https://youtu.be/rWRy08LEgQY"
+    },
+    {
+      "video_id": "7nqtnVMOtV0",
+      "type": "video",
+      "title": "Doppiatore e podcaster (seconda parte) | con Filippo Carrozzo di Fiabe in Carrozza",
+      "date": "2018-11-07",
+      "duration": 989,
+      "url": "https://youtu.be/7nqtnVMOtV0"
     },
     {
       "video_id": "X7uULorOfhk",
